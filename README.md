@@ -1,22 +1,41 @@
-## Hi, I'm Venkat Reddy 👋
+<p align="center">
+  <img src="./profile/cards/01-header.svg" width="100%" alt="Venkata Reddy Annareddy, Full Stack Developer" />
+</p>
 
-**Full Stack Developer** in Hyderabad, India, with 8+ years of experience building scalable, high-performance web applications and APIs, from the database layer to responsive front ends.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=avreddy7793&label=PROFILE%20VIEWS&color=2dd4bf&style=flat-square" alt="Profile views" />
+</p>
 
-- 💼 Currently at **VikingCloud** (formerly Sysnet Global Solutions), building serverless apps with Node.js, AWS AppSync and React/Angular
-- 🔁 Led an **AngularJS → Angular 2+** migration and front-end performance work that cut page load times
-- 🔒 Care about clean, secure code: code reviews, SQL injection and XSS prevention, Agile delivery
-- 🤝 Open to full stack, Node.js and AWS serverless roles
+<p align="center">
+  <img src="./profile/cards/02-about.svg" width="100%" alt="About me" />
+</p>
 
-### 🛠️ Tech stack
+<p align="center">
+  <img src="./profile/cards/03-stack.svg" width="100%" alt="Tech stack" />
+</p>
 
-**Frontend:** React · Angular (2+) · AngularJS · TypeScript · JavaScript · HTML5 · CSS · Bootstrap · jQuery
+<p align="center">
+  <img src="./profile/cards/04-experience.svg" width="100%" alt="Experience" />
+</p>
 
-**Backend:** Node.js · Express.js · REST & GraphQL APIs · Microservices
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=avreddy7793&show_icons=true&count_private=true&include_all_commits=true&bg_color=0d1117&title_color=2dd4bf&icon_color=2dd4bf&text_color=c9d1d9&border_color=30363d&border_radius=14" width="49%" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=avreddy7793&layout=compact&bg_color=0d1117&title_color=2dd4bf&text_color=c9d1d9&border_color=30363d&border_radius=14" width="49%" alt="Most used languages" />
+</p>
 
-**Cloud & DevOps:** AWS (Lambda / Serverless, AppSync, API Gateway, EC2, S3, VPC) · Docker · Git
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=avreddy7793&background=0d1117&border=30363d&ring=2dd4bf&fire=2dd4bf&currStreakLabel=2dd4bf&sideLabels=c9d1d9&currStreakNum=e6edf3&sideNums=e6edf3&dates=8b949e&border_radius=14" width="100%" alt="Contribution streak" />
+</p>
 
-**Databases:** PostgreSQL · MySQL · MongoDB · DynamoDB
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=avreddy7793&bg_color=0d1117&color=c9d1d9&line=2dd4bf&point=e6edf3&area=true&area_color=2dd4bf&title_color=2dd4bf&hide_border=false&border_color=30363d&radius=14" width="100%" alt="Contribution activity" />
+</p>
 
-### 📫 Connect
+<p align="center">
+  <a href="https://www.linkedin.com/in/annareddy-venkatareddy-a04b75192"><img src="./profile/cards/06-link-linkedin.svg" height="44" alt="LinkedIn" /></a>
+  <a href="https://github.com/avreddy7793"><img src="./profile/cards/06-link-github.svg" height="44" alt="GitHub" /></a>
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/annareddy-venkatareddy-a04b75192)
+<p align="center">
+  <img src="./profile/cards/05-footer.svg" width="100%" alt="Thanks for stopping by" />
+</p>
