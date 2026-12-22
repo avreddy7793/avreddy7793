@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="44" viewBox="0 0 180 44">
+<rect x="1" y="1" width="178" height="42" rx="10" fill="#0d1117" stroke="#30363d"/>
+<rect x="1" y="40" width="178" height="3" rx="1.5" fill="#0a66c2"/>
+<rect x="14" y="11" width="22" height="22" rx="5" fill="#0a66c2"/>
+<text x="25" y="27" text-anchor="middle" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#fff">in</text>
+<text x="48" y="28" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#e6edf3">LinkedIn</text>
+</svg>
