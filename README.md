@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile/cards/01-header.svg" width="100%" alt="Venkata Reddy Annareddy, Full Stack Developer" />
+  <img src="./profile/cards/01-header.svg" width="100%" alt="Venkat Reddy Annareddy, Full Stack Developer" />
 </p>
 
 <p align="center">
